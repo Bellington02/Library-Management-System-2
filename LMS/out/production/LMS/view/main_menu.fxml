@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml" fx:controller="controller.MainMenuController"
+      style="-fx-background-image: url('/library.jpg');
+             -fx-background-size: cover;
+             -fx-background-position: center center;">
+
+    <Label text="📘 Welcome To Bellington's Library Management System" style="-fx-font-size: 35px; -fx-text-fill: white;"/>
+
+    <Button text="👤 Manage Authors" onAction="#openAuthor" prefWidth="200"/>
+    <Button text="📚 Manage Books" onAction="#openBook" prefWidth="200"/>
+    <Button text="👨‍🎓 Manage Students" onAction="#openStudent" prefWidth="200"/>
+    <Button text="🔁 Borrowing" onAction="#openBorrowing" prefWidth="200"/>
+    <Button text="🧑‍💼 Librarians" onAction="#openLibrarian" prefWidth="200"/>
+    <Button text="🚪 Logout" onAction="#handleLogout" prefWidth="100"/>
+
+</VBox>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml" fx:controller="controller.BorrowingController">
+
+    <Label text="Borrow a Book"/>
+
+    <ComboBox fx:id="bookComboBox" promptText="Select Book"/>
+    <ComboBox fx:id="studentComboBox" promptText="Select Student"/>
+    <DatePicker fx:id="borrowDatePicker" promptText="Borrow Date"/>
+    <DatePicker fx:id="returnDatePicker" promptText="Return Date"/>
+
+    <Button text="Record Borrowing" onAction="#handleBorrow"/>
+    <Label fx:id="statusLabel"/>
+
+    <TableView fx:id="borrowingTable" prefWidth="450">
+        <columns>
+            <TableColumn fx:id="idColumn" text="ID" prefWidth="50"/>
+            <TableColumn fx:id="bookIdColumn" text="Book ID" prefWidth="100"/>
+            <TableColumn fx:id="studentIdColumn" text="Student ID" prefWidth="100"/>
+            <TableColumn fx:id="borrowDateColumn" text="Borrowed" prefWidth="100"/>
+            <TableColumn fx:id="returnDateColumn" text="Return" prefWidth="100"/>
+        </columns>
+    </TableView>
+</VBox>

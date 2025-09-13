@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.collections.*?>
+
+<VBox spacing="10" alignment="CENTER" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml" fx:controller="controller.AuthorController">
+
+    <Label text="Add Author to Library"/>
+    <TextField fx:id="authorNameField" promptText="Enter Author Name"/>
+    <Button text="Add Author" onAction="#handleAddAuthor"/>
+    <Label fx:id="statusLabel"/>
+
+    <TableView fx:id="authorTable" prefWidth="300">
+        <columns>
+            <TableColumn fx:id="idColumn" text="ID" prefWidth="50"/>
+            <TableColumn fx:id="nameColumn" text="Name" prefWidth="250"/>
+        </columns>
+    </TableView>
+
+</VBox>

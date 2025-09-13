@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml" fx:controller="controller.MainMenuController">
+
+    <Label text="📘 Library Management System" style="-fx-font-size: 18px;"/>
+
+    <Button text="👤 Manage Authors" onAction="#openAuthor"/>
+    <Button text="📚 Manage Books" onAction="#openBook"/>
+    <Button text="👨‍🎓 Manage Students" onAction="#openStudent"/>
+    <Button text="🔁 Borrowing" onAction="#openBorrowing"/>
+    <Button text="🧑‍💼 Librarians" onAction="#openLibrarian"/>
+
+</VBox>

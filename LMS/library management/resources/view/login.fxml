@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml" fx:controller="controller.LoginController">
+
+    <Label text="🔑 Login To Bellington's Library" style="-fx-font-size: 30px;"/>
+
+    <TextField fx:id="emailField" promptText="Email" prefWidth="450"/>
+    <PasswordField fx:id="passwordField" promptText="Password" prefWidth="450"/>
+
+    <Button text="Login" onAction="#handleLogin" prefWidth="200"/>
+    <Hyperlink text="Don't have an account? Sign Up" onAction="#goToSignup"/>
+
+    <Label fx:id="errorLabel" textFill="red"/>
+
+</VBox>

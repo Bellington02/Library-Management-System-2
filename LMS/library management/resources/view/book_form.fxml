@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml" fx:controller="controller.BookController">
+
+    <Label text="Add Book to Library"/>
+    <TextField fx:id="bookTitleField" promptText="Enter Book Title"/>
+    <ComboBox fx:id="authorComboBox" promptText="Select Author"/>
+    <Button text="Add Book" onAction="#handleAddBook"/>
+    <Label fx:id="statusLabel"/>
+
+    <TableView fx:id="bookTable" prefWidth="400">
+        <columns>
+            <TableColumn fx:id="bookIdColumn" text="ID" prefWidth="50"/>
+            <TableColumn fx:id="bookTitleColumn" text="Title" prefWidth="200"/>
+            <TableColumn fx:id="bookAuthorIdColumn" text="Author ID" prefWidth="100"/>
+        </columns>
+    </TableView>
+
+</VBox>
